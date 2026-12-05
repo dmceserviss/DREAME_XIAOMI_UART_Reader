@@ -28,7 +28,7 @@ Connect the adapter to the robot vacuum's motherboard service port according to 
 > **⚠️ Warning:** Make sure the logic voltage levels match (typically **3.3V** for STM32 and robot vacuum UART ports) to avoid damaging the motherboard.
 
 ### 1. STM32 Blue Pill Connection Schematic
-![Wiring Diagram](images/blue-pill_PINOUT.jpg)
+![Wiring Diagram](DREAME_XIAOMI_UART_Reader/images/Robot_PINOUT.jpg)
 
 ### 2. Service Port & Board Pinout
 ![Pinout Diagram](images/Robot_PINOUT.jpg)
