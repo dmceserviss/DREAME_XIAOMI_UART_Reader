@@ -65,3 +65,5 @@ Connect the adapter to the robot vacuum's motherboard service port according to 
 ## 📺 Video Tutorial
 
 Watch the full step-by-step guide on how to build the diagnostic test bench, assemble this adapter, and read error logs on YouTube:
+
+https://youtu.be/NM5eMFoTs1U
